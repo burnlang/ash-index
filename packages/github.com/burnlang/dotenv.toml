@@ -1,0 +1,4 @@
+name = "github.com/burnlang/dotenv"
+description = "Loads settings from .env files, with a file per environment such as .env.staging"
+kind = "lib"
+keywords = ["dotenv", "env", "config", "settings"]
